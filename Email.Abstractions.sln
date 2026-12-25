@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A1B2C3D4-E5F
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Email.Abstractions", "src\Email.Abstractions\Email.Abstractions.csproj", "{B2C3D4E5-F678-9012-ABCD-EF2345678901}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Email.Abstractions.Tests", "tests\Email.Abstractions.Tests\Email.Abstractions.Tests.csproj", "{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,11 +21,16 @@ Global
 		{B2C3D4E5-F678-9012-ABCD-EF2345678901}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B2C3D4E5-F678-9012-ABCD-EF2345678901}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B2C3D4E5-F678-9012-ABCD-EF2345678901}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{B2C3D4E5-F678-9012-ABCD-EF2345678901} = {A1B2C3D4-E5F6-7890-ABCD-EF1234567890}
+		{E6C5FDC6-0AD7-4A7F-81CC-1B394DECCA6D} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
