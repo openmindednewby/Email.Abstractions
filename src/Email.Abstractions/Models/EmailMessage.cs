@@ -47,4 +47,9 @@ public sealed record EmailMessage
   /// are written verbatim, so callers MUST validate them (allowlist + no CRLF).
   /// </summary>
   public IReadOnlyDictionary<string, string>? CustomHeaders { get; init; }
+
+  /// <summary>
+  /// Optional files attached to the message; null or empty sends none.
+  /// </summary>
+  public IReadOnlyList<EmailAttachment>? Attachments { get; init; }
 }
